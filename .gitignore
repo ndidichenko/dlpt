@@ -1,0 +1,49 @@
+# Large model files
+*.pt
+*.pth
+yolov8*.pt
+
+# Large datasets
+*.zip
+PennFudanPed/
+PennFudanPed.zip
+aquarium_dataset/
+data-PennFudanPed/
+
+# MNIST data
+**/MNIST/raw/
+**/FashionMNIST/raw/
+**/DATA_MNIST/
+**/DATA_FASHION_MNIST/
+
+# Monkeys dataset
+**/Monkeys/training/
+**/Monkeys/validation/
+
+# TensorFlow logs
+**/logs_*/
+**/logs/
+
+# Large event files
+*.tfevents.*
+
+# Model checkpoints
+**/checkpoints/
+**/*CHECKPOINTS/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset caches
+*.cache
+
+# Training runs
+runs/
+
+# Large images (optional - adjust as needed)
+# Uncomment if you want to exclude all training images
+# *.jpg
+# *.jpeg
+# *.png
